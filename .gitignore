@@ -1,0 +1,9 @@
+/vendor/
+/config/google_oauth.local.php
+/config/ai.local.php
+/config/database.local.php
+/config/deploy.local.json
+/focus-board-*.json
+/in
+/database/f1_hub.sql
+/database/f1_hub_localhost.sql

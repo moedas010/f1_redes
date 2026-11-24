@@ -1,0 +1,6 @@
+<?php
+return [
+    // Cria uma chave Gemini no Google AI Studio e cola-a aqui.
+    'api_key' => 'COLOCA_A_TUA_CHAVE_GEMINI_AQUI',
+    'model' => 'gemini-3.8-flash',
+];

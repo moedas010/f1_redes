@@ -1,0 +1,7 @@
+{
+  "ftp_host": "ftpupload.net",
+  "ftp_port": 21,
+  "ftp_username": "COPIA_DO_PAINEL_INFINITYFREE",
+  "ftp_password": "",
+  "remote_path": "/htdocs"
+}

@@ -1,0 +1,8 @@
+<?php
+return [
+    // Preenche com os dados MySQL indicados no painel InfinityFree.
+    'host' => 'NOME_DO_SERVIDOR_MYSQL',
+    'database' => 'NOME_DA_BASE_DE_DADOS',
+    'username' => 'UTILIZADOR_MYSQL',
+    'password' => 'PALAVRA_PASSE_MYSQL',
+];
